@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Palindrome Checker</h1>
+    <input id="myInput"type="text" placeholder="String to check">
+    <button id="check">Check</button>
+    
+
+    <script>
+        const checkbtn = document.getElementById("check")
+        const inputval = document.getElementById("myInput")
+        checkbtn.addEventListener("click", function(){
+            value = inputval.value;
+            end = value.length - 1 //6
+            for (let i = 0; i<value.length-1; i++){
+                if (value[i] !== value[end]){
+                    alert("this string is not a palindrome :C ");
+                    return;
+                }
+                end --;
+            }
+            alert("This string is a palindrome!");
+        })
+    </script>
+</body>
+</html>
